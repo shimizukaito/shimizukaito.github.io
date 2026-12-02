@@ -566,12 +566,12 @@ h3 {
 }
 
 .achievement-table {
-  border-bottom: 2px solid color-mix(in srgb, var(--text) 36%, transparent);
+  border-bottom: 2px solid color-mix(in srgb, var(--text) 24%, transparent);
   margin-left: clamp(0px, 3vw, 64px);
 }
 
 .achievement-table article {
-  border-top: 2px solid color-mix(in srgb, var(--text) 36%, transparent);
+  border-top: 2px solid color-mix(in srgb, var(--text) 24%, transparent);
   display: grid;
   gap: clamp(13px, 2.2vw, 30px);
   grid-template-columns: 92px minmax(0, 1fr);
